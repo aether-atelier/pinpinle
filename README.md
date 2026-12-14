@@ -2,7 +2,7 @@
 
 开源、零后端、纯浏览器本地运行的**照片转拼豆图纸生成器与拼搭辅助工作台**。
 
-在线体验地址（启用 GitHub Pages 后访问）：https://z18631688133-ui.github.io/pinpinle/
+在线体验地址（启用 GitHub Pages 后访问）：https://aether-atelier.github.io/pinpinle/
 
 上传任意图片即可在本地通过 CIELAB (`DE2000`) 感知色差算法映射为标准拼豆色号，支持交互式像素修图、逐行拼豆打卡与高清分板打印导出，保护图片隐私，部署即可用。
 
